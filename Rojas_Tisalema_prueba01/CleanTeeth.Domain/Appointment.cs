@@ -6,13 +6,14 @@ public class Appointment
     public Guid PatientId { get; private set; }
     public Guid DentistId { get; private set; }
     public AppointmentStatus Status { get; private set; }
-    public void Cancel(Appointment appointment)
+    public void Cancel()
     {
-        if (appointment.Status == AppointmentStatus.Completed)
+        if (Status != AppointmentStatus.Scheduled)
         {
-            throw new Exception("No se puede cancelar");
+            throw new BusinessRuleException($"Solo se puede cancelar una cita programada");
         }
-        appointment.Status = AppointmentStatus.Cancelled;
+
+        Status = AppointmentStatus.Cancelled;
     }
 
 }

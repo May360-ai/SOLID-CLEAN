@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj",
       "projectName": "CleanTeeth.Domain",
-      "projectPath": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj",
+      "projectPath": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj",
       "packagesPath": "C:\\Users\\maya2\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\obj\\",
+      "outputPath": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

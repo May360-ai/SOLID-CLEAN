@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\",
+  "WorkspaceRootPath": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6FE12355-6E17-4E3F-A395-7158B4AD3BA7}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\maya2\\documents\\patronessoftware\\ejerciciossuplementarios\\rojas_tisalema_prueba01\\cleanteeth.domain\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6FE12355-6E17-4E3F-A395-7158B4AD3BA7}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\maya2\\documents\\patronessoftware\\prueba\\rojas_tisalema_prueba01\\cleanteeth.domain\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6FE12355-6E17-4E3F-A395-7158B4AD3BA7}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\maya2\\documents\\patronessoftware\\ejerciciossuplementarios\\rojas_tisalema_prueba01\\cleanteeth.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6FE12355-6E17-4E3F-A395-7158B4AD3BA7}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\maya2\\documents\\patronessoftware\\prueba\\rojas_tisalema_prueba01\\cleanteeth.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -40,11 +40,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Appointment.cs",
-              "DocumentMoniker": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Appointment.cs",
               "RelativeDocumentMoniker": "CleanTeeth.Domain\\Appointment.cs",
-              "ToolTip": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Appointment.cs",
+              "ToolTip": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Appointment.cs",
               "RelativeToolTip": "CleanTeeth.Domain\\Appointment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-02T13:40:30.054Z",
               "EditorCaption": ""
@@ -53,14 +53,13 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Program.cs",
               "RelativeDocumentMoniker": "CleanTeeth.Domain\\Program.cs",
-              "ToolTip": "C:\\Users\\maya2\\Documents\\patronesSoftware\\EjerciciosSuplementarios\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Program.cs",
+              "ToolTip": "C:\\Users\\maya2\\Documents\\patronesSoftware\\Prueba\\Rojas_Tisalema_prueba01\\CleanTeeth.Domain\\Program.cs",
               "RelativeToolTip": "CleanTeeth.Domain\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T13:40:05.208Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-02T13:40:05.208Z"
             }
           ]
         }
